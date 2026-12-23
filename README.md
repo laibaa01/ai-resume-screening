@@ -19,7 +19,7 @@ Demo project. AI scores can be wrong or biased, so HR makes the final decision. 
 - Confirmation email to candidate
 
 ## Screenshots
-![Workflow](workflow.jng)
-![Form](form.jng)
-![Sheet](sheet.jng)
-![Email](hr.jpg)
+![Workflow](workflow.png)
+![Form](form.png)
+![Sheet](sheet.png)
+![Email](email.png)
