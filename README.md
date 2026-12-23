@@ -18,8 +18,3 @@ Demo project. AI scores can be wrong or biased, so HR makes the final decision. 
 - CV attached to HR email
 - Confirmation email to candidate
 
-## Screenshots
-![Workflow](workflow.png)
-![Form](form.png)
-![Sheet](sheet.png)
-![Email](email.png)
