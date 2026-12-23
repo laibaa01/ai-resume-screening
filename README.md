@@ -12,3 +12,14 @@ n8n workflow: PDF CV upload -> text extraction -> Gemini screening -> Google She
 
 ## Limitations
 Demo project. AI scores can be wrong or biased, so HR makes the final decision. Use fake CVs only.
+
+
+## Features
+- CV attached to HR email
+- Confirmation email to candidate
+
+## Screenshots
+![Workflow](workflow.jng)
+![Form](form.jng)
+![Sheet](sheet.jng)
+![Email](hr.jpg)
